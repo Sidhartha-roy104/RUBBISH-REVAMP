@@ -1,0 +1,131 @@
+/* General Reset */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Request Container */
+.request-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Content layout: map + form side-by-side */
+.content {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-top: 15px;
+}
+
+/* Map column */
+.map-column {
+    flex: 1 1 40%;
+    min-width: 280px;
+}
+
+#map {
+    width: 100%;
+    min-height: 420px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* Form column */
+.form-column {
+    flex: 1 1 60%;
+    min-width: 300px;
+    text-align: left;
+}
+
+/* Keep form styles (your existing selectors use .request-form) */
+.request-form .form-group,
+.request-form input,
+.request-form textarea,
+.request-form select {
+    /* ...existing style preserved below... */
+}
+
+/* Headings and text */
+.request-container h1 {
+    color: #2c3e50;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.request-container p {
+    color: #555;
+    font-size: 1.05em;
+    margin-bottom: 10px;
+}
+
+/* Form */
+.request-form .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.request-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #34495e;
+}
+
+.request-form input,
+.request-form textarea,
+.request-form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.request-form textarea {
+    resize: vertical;
+}
+
+.request-form input:focus,
+.request-form textarea:focus,
+.request-form select:focus {
+    outline: none;
+    border-color: #16a085;
+    box-shadow: 0 0 5px rgba(22, 160, 133, 0.5);
+}
+
+/* Submit Button */
+.submit-button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1.05em;
+    background: #16a085;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.submit-button:hover {
+    background: #1abc9c;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background: #2c3e50;
+    color: #fff;
+    border-radius: 8px;
+}
